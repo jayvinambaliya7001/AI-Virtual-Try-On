@@ -1,0 +1,24 @@
+.bm-page {
+  padding-top: calc(var(--nav-height) + 34px);
+  padding-bottom: 96px;
+}
+
+.bm-head {
+  margin-bottom: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bm-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 28px;
+  align-items: start;
+}
+
+@media (max-width: 1120px) {
+  .bm-grid {
+    grid-template-columns: 1fr;
+  }
+}

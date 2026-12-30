@@ -1,0 +1,5 @@
+.pvto-page {
+  padding-top: calc(var(--nav-height) + 34px);
+  padding-bottom: 96px;
+  min-height: 100vh;
+}

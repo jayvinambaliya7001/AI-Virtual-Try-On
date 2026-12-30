@@ -1,0 +1,102 @@
+/* ==========================================================================
+   Customer Reviews — 3-Column Editorial Testimonials
+   ========================================================================== */
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.review-card {
+  padding: 30px 28px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  transition: transform var(--transition-base),
+    border-color var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.review-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold-border-strong);
+  box-shadow: var(--shadow-card);
+}
+
+.review-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.review-card__stars {
+  display: inline-flex;
+  gap: 4px;
+  color: var(--gold-light);
+}
+
+.review-card__quote-icon {
+  color: rgba(198, 161, 91, 0.32);
+}
+
+.review-card__text {
+  font-size: 0.96rem;
+  line-height: 1.75;
+  color: var(--off-white);
+  margin-bottom: 22px;
+  flex: 1;
+}
+
+.review-card__fit-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  align-self: flex-start;
+  padding: 5px 11px;
+  border-radius: var(--radius-pill);
+  background: rgba(88, 102, 77, 0.2);
+  border: 1px solid var(--sage-border);
+  color: #cdd7c4;
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  margin-bottom: 20px;
+}
+
+.review-card__footer {
+  padding-top: 18px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.review-card__name {
+  font-family: var(--font-heading);
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 2px;
+}
+
+.review-card__role {
+  font-size: 0.76rem;
+  color: var(--grey);
+}
+
+.review-card__piece {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  text-align: right;
+}
+
+@media (max-width: 1024px) {
+  .reviews-grid {
+    grid-template-columns: 1fr;
+  }
+}

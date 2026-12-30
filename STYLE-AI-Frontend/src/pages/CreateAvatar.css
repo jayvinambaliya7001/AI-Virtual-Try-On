@@ -1,0 +1,11 @@
+.create-avatar-page {
+  padding-top: calc(var(--nav-height) + 34px);
+  padding-bottom: 96px;
+}
+
+.create-avatar-head {
+  margin-bottom: 34px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}

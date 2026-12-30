@@ -1,0 +1,60 @@
+# Environment & Secrets (NEVER commit real credentials)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+secrets/
+private/
+.aws/
+.ssh/
+.npmrc
+.pypirc
+
+# Dependencies & Virtual Environments
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Build Outputs & Logs
+dist/
+build/
+logs/
+*.log
+
+# Private User Data, Generated Outputs & Databases
+uploads/
+outputs/
+backups/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+database/*.db
+database/*.db-shm
+database/*.db-wal
+Ultralytics/
+
+# Large AI Model Weights & Cloned External Repos (keeps backend-python/app/models/ tracked!)
+/models/
+backend-python/repos/
+*.pt
+*.pth
+*.onnx
+*.safetensors
+*.ckpt
+*.h5
+*.pkl
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

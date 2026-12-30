@@ -1,0 +1,64 @@
+========================================================================
+AI VIRTUAL TRY-ON — SEQUENTIAL LOCAL EXECUTION REPORT
+========================================================================
+Generated At (UTC) : 2026-12-18T13:10:25.681966+00:00
+Person Input       : <project-root>/sample_data\sample_person.jpg
+Clothing Input     : <project-root>/sample_data\sample_clothes.jpg
+Overall Status     : SUCCESS
+Total Duration     : 1220.82 s
+Execution Log      : <project-root>/logs\execution_log.txt
+
+--- STAGE 1: YOLOv8 ---
+Model Name       : YOLOv8
+Repository       : https://github.com/ultralytics/ultralytics (AGPL-3.0 / pip package ultralytics)
+Pretrained Weights: <project-root>/models\yolo\yolov8n.pt
+Execution Device : cuda:0
+Execution Time   : 84.225 s
+Peak GPU Memory  : 90.0 MB
+Output File Path : <project-root>/outputs\01_yolo_detection.jpg, <project-root>/outputs\01_yolo_detection.json
+Status           : SUCCESS
+Error Details    : None
+
+--- STAGE 2: SCHP (Self-Correction Human Parsing - LIP) ---
+Model Name       : SCHP (Self-Correction Human Parsing - LIP)
+Repository       : https://github.com/GoGoDuck912/Self-Correction-Human-Parsing
+Pretrained Weights: <project-root>/models\schp\exp-schp-201908261155-lip.pth
+Execution Device : cuda:0
+Execution Time   : 20.495 s
+Peak GPU Memory  : 572.0 MB
+Output File Path : <project-root>/outputs\02_schp_segmentation.png
+Status           : SUCCESS
+Error Details    : None
+
+--- STAGE 3: DWPose (YOLOX-L + DW-LL UCOCO 384) ---
+Model Name       : DWPose (YOLOX-L + DW-LL UCOCO 384)
+Repository       : https://github.com/IDEA-Research/DWPose
+Pretrained Weights: <project-root>/models\dwpose\yolox_l.onnx; <project-root>/models\dwpose\dw-ll_ucoco_384.onnx
+Execution Device : cuda:0 (CUDAExecutionProvider / CUDAExecutionProvider)
+Execution Time   : 17.069 s
+Peak GPU Memory  : 2457.25 MB
+Output File Path : <project-root>/outputs\03_dwpose_skeleton.jpg, <project-root>/outputs\03_dwpose_keypoints.json
+Status           : SUCCESS
+Error Details    : None
+
+--- STAGE 4: DensePose (R_50_FPN_s1x) ---
+Model Name       : DensePose (R_50_FPN_s1x)
+Repository       : https://github.com/facebookresearch/detectron2 (projects/DensePose)
+Pretrained Weights: <project-root>/models\densepose\model_final_162be9.pkl
+Execution Device : cuda:0
+Execution Time   : 43.117 s
+Peak GPU Memory  : 686.0 MB
+Output File Path : <project-root>/outputs\04_densepose_map.png
+Status           : SUCCESS
+Error Details    : None
+
+--- STAGE 5: IDM-VTON ---
+Model Name       : IDM-VTON
+Repository       : https://github.com/yisol/IDM-VTON
+Pretrained Weights: <project-root>/models\idm_vton (yisol/IDM-VTON)
+Execution Device : cuda:0 (fp16 + disk/cpu block offload, 576x768)
+Execution Time   : 1042.086 s
+Peak GPU Memory  : 1158.0 MB
+Output File Path : <project-root>/outputs\05_final_tryon.png
+Status           : SUCCESS
+Error Details    : None

@@ -1,0 +1,295 @@
+/* ==========================================================================
+   AI Virtual Try-On Promotional Banner
+   Full-body realistic fashion avatar preview with object-fit: contain
+   ========================================================================== */
+
+.vto-section {
+  padding-block: 88px;
+}
+
+.vto-banner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 48px;
+  padding: 56px 60px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(
+    135deg,
+    #141414 0%,
+    #0e0e0e 55%,
+    #161914 100%
+  );
+  border: 1px solid var(--gold-border);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.vto-banner__sage-glow {
+  position: absolute;
+  right: 8%;
+  top: 10%;
+  width: 440px;
+  height: 440px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(88, 102, 77, 0.25) 0%,
+    rgba(88, 102, 77, 0) 70%
+  );
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.vto-banner__gold-glow {
+  position: absolute;
+  left: -80px;
+  bottom: -100px;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(198, 161, 91, 0.14) 0%,
+    rgba(198, 161, 91, 0) 70%
+  );
+  filter: blur(30px);
+  pointer-events: none;
+}
+
+.vto-banner__content {
+  position: relative;
+  z-index: 2;
+}
+
+.vto-banner__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(88, 102, 77, 0.2);
+  border: 1px solid var(--sage-border);
+  color: #cdd7c4;
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.vto-banner__title {
+  font-family: var(--font-heading);
+  font-weight: 500;
+  font-size: clamp(2.1rem, 3.3vw, 3rem);
+  line-height: 1.12;
+  color: var(--white);
+  margin-bottom: 18px;
+}
+
+.vto-banner__title em {
+  font-style: italic;
+  color: var(--gold-light);
+}
+
+.vto-banner__desc {
+  color: var(--grey);
+  font-size: 0.98rem;
+  line-height: 1.75;
+  max-width: 520px;
+  margin-bottom: 22px;
+}
+
+.vto-banner__selected {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  margin-bottom: 20px;
+  border-radius: var(--radius-sm);
+  background: rgba(198, 161, 91, 0.12);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-light);
+  font-size: 0.8rem;
+}
+
+.vto-banner__presets {
+  margin-bottom: 26px;
+}
+
+.vto-banner__preset-label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+
+.vto-banner__preset-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.vto-preset-chip {
+  padding: 8px 14px;
+  font-size: 0.74rem;
+  border-radius: var(--radius-xs);
+  border: 1px solid var(--border-subtle);
+  background: rgba(11, 11, 11, 0.65);
+  color: var(--grey);
+  transition: all var(--transition-fast);
+}
+
+.vto-preset-chip:hover {
+  border-color: var(--gold-border);
+  color: var(--white);
+}
+
+.vto-preset-chip--active {
+  border-color: var(--gold);
+  background: rgba(198, 161, 91, 0.15);
+  color: var(--gold-light);
+}
+
+.vto-banner__specs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 30px;
+  padding-block: 18px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.vto-spec {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: var(--gold-light);
+}
+
+.vto-spec strong {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--white);
+  margin-bottom: 2px;
+}
+
+.vto-spec span {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--grey);
+  line-height: 1.4;
+}
+
+/* Right Avatar Stage */
+.vto-banner__visual {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: center;
+}
+
+.vto-avatar-stage {
+  position: relative;
+  width: 100%;
+  height: 590px;
+  border-radius: var(--radius-md);
+  background: radial-gradient(
+    circle at 50% 52%,
+    rgba(23, 23, 23, 0.9) 0%,
+    #0B0B0B 82%
+  );
+  border: 1px solid rgba(198, 161, 91, 0.2);
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.vto-avatar-stage__grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(
+      rgba(198, 161, 91, 0.04) 1px,
+      transparent 1px
+    ),
+    linear-gradient(90deg, rgba(198, 161, 91, 0.04) 1px, transparent 1px);
+  background-size: 36px 36px;
+  mask-image: radial-gradient(circle, black 35%, transparent 78%);
+  pointer-events: none;
+}
+
+.vto-avatar-stage__img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center center;
+  position: relative;
+  z-index: 1;
+}
+
+.vto-hud-card {
+  position: absolute;
+  z-index: 3;
+  padding: 10px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(11, 11, 11, 0.85);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--gold-border);
+}
+
+.vto-hud-card--top {
+  top: 20px;
+  right: 20px;
+}
+
+.vto-hud-card--bottom {
+  bottom: 20px;
+  left: 20px;
+}
+
+.vto-hud-card__eyebrow {
+  display: block;
+  font-size: 0.62rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 2px;
+}
+
+.vto-hud-card__value {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--white);
+}
+
+.vto-hud-card__note {
+  font-size: 0.78rem;
+  color: var(--off-white);
+}
+
+@media (max-width: 1080px) {
+  .vto-banner {
+    grid-template-columns: 1fr;
+    padding: 36px 28px;
+  }
+
+  .vto-avatar-stage {
+    height: 520px;
+  }
+}
+
+@media (max-width: 640px) {
+  .vto-banner__specs {
+    grid-template-columns: 1fr;
+  }
+
+  .vto-avatar-stage {
+    height: 440px;
+  }
+}

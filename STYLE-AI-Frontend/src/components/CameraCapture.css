@@ -1,0 +1,62 @@
+.camera-modal {
+  width: 100%;
+  max-width: 560px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border-strong);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+.camera-modal__head {
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--border-subtle);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.camera-modal__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 0.78rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.camera-modal__head button {
+  color: var(--grey);
+}
+
+.camera-modal__viewport {
+  height: 420px;
+  background: #070707;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.camera-modal__video,
+.camera-modal__preview {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.camera-modal__error {
+  padding: 28px;
+  text-align: center;
+  color: var(--grey);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.camera-modal__foot {
+  padding: 18px 22px;
+  border-top: 1px solid var(--border-subtle);
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}

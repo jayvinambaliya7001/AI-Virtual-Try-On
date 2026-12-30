@@ -1,0 +1,89 @@
+.vto-options-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  margin-bottom: 28px;
+}
+
+.vto-option-card {
+  padding: 26px 28px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  transition: border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.vto-option-card--personal {
+  background: linear-gradient(155deg, #191815 0%, #121212 100%);
+  border-color: var(--gold-border);
+}
+
+.vto-option-card--active {
+  border-color: var(--gold-border-strong);
+  box-shadow: var(--shadow-gold);
+}
+
+.vto-option-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.vto-option-tag {
+  font-size: 0.68rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+
+.vto-option-tag--gold {
+  color: var(--gold);
+}
+
+.vto-option-pill {
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgba(198, 161, 91, 0.16);
+  border: 1px solid var(--gold-border);
+  color: var(--gold-light);
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.vto-option-pill--sage {
+  background: rgba(88, 102, 77, 0.24);
+  border-color: var(--sage-border);
+  color: #cdd7c4;
+}
+
+.vto-option-card h2 {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.vto-option-card p {
+  font-size: 0.9rem;
+  color: var(--grey);
+  line-height: 1.65;
+  flex: 1;
+}
+
+.vto-option-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 6px;
+}
+
+@media (max-width: 960px) {
+  .vto-options-grid {
+    grid-template-columns: 1fr;
+  }
+}

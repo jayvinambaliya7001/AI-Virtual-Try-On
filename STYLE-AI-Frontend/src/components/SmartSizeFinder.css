@@ -1,0 +1,222 @@
+/* ==========================================================================
+   Smart Size Finder — Interactive Luxury Fit Profiler
+   ========================================================================== */
+
+.size-finder {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.size-finder__intro {
+  color: var(--grey);
+  font-size: 0.96rem;
+  line-height: 1.75;
+  margin-top: 14px;
+  margin-bottom: 32px;
+  max-width: 560px;
+}
+
+.size-finder__form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.size-finder__field label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 12px;
+}
+
+.size-finder__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.size-chip {
+  padding: 10px 16px;
+  border-radius: var(--radius-xs);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  color: var(--grey);
+  font-size: 0.8rem;
+  transition: all var(--transition-fast);
+}
+
+.size-chip:hover {
+  border-color: var(--gold-border);
+  color: var(--white);
+}
+
+.size-chip--active {
+  border-color: var(--gold);
+  background: rgba(198, 161, 91, 0.14);
+  color: var(--gold-light);
+}
+
+.size-finder__sliders {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.size-slider-box {
+  padding: 18px 20px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+}
+
+.size-slider-box__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.size-slider-box__head label {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--grey);
+}
+
+.size-slider-box__head span {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--gold-light);
+}
+
+.size-slider-box input[type='range'] {
+  width: 100%;
+  accent-color: var(--gold);
+  cursor: pointer;
+}
+
+/* Result Card */
+.size-result-card {
+  position: relative;
+  padding: 34px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, #1b1b1b 0%, #101010 100%);
+  border: 1px solid var(--gold-border-strong);
+  box-shadow: var(--shadow-card), var(--shadow-gold);
+}
+
+.size-result-card__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.size-result-card__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.size-result-card__confidence {
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(88, 102, 77, 0.24);
+  border: 1px solid var(--sage-border);
+  color: #d6e0cd;
+  font-size: 0.72rem;
+  font-weight: 500;
+}
+
+.size-result-card__main {
+  text-align: center;
+  padding: 24px 16px;
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 24px;
+}
+
+.size-result-card__label {
+  display: block;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+
+.size-result-card__size {
+  font-family: var(--font-heading);
+  font-size: 4.5rem;
+  line-height: 1;
+  font-weight: 500;
+  color: var(--gold-light);
+  margin-bottom: 8px;
+}
+
+.size-result-card__eu {
+  font-size: 0.88rem;
+  letter-spacing: 0.16em;
+  color: var(--white);
+}
+
+.size-result-card__specs {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.size-result-card__specs div {
+  padding: 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(11, 11, 11, 0.65);
+  border: 1px solid var(--border-subtle);
+}
+
+.size-result-card__specs span {
+  display: block;
+  font-size: 0.64rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 4px;
+}
+
+.size-result-card__specs strong {
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.size-result-card__btn {
+  width: 100%;
+}
+
+@media (max-width: 1024px) {
+  .size-finder {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+@media (max-width: 600px) {
+  .size-finder__sliders,
+  .size-result-card__specs {
+    grid-template-columns: 1fr;
+  }
+
+  .size-result-card {
+    padding: 24px;
+  }
+}

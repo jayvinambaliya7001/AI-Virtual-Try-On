@@ -1,0 +1,171 @@
+/* ==========================================================================
+   Account & Client Atelier Page
+   ========================================================================== */
+
+.account-page {
+  padding-top: calc(var(--nav-height) + 40px);
+  padding-bottom: 96px;
+}
+
+.account-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: 36px;
+  margin-bottom: 40px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.account-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-bottom: 72px;
+}
+
+.account-card {
+  padding: 28px;
+  border-radius: var(--radius-md);
+  background: var(--bg-card);
+  border: 1px solid var(--gold-border);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.account-card__head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold-light);
+}
+
+.account-card__head h2 {
+  font-family: var(--font-heading);
+  font-size: 1.35rem;
+  font-weight: 500;
+  color: var(--white);
+}
+
+.account-fit-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.account-fit-summary div {
+  padding: 14px 12px;
+  border-radius: var(--radius-sm);
+  background: rgba(11, 11, 11, 0.68);
+  border: 1px solid var(--border-subtle);
+}
+
+.account-fit-summary span {
+  display: block;
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 4px;
+}
+
+.account-fit-summary strong {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--gold-light);
+}
+
+.account-quick-sizes > span {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--grey);
+  margin-bottom: 10px;
+}
+
+.account-quick-sizes > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.account-card__link {
+  margin-top: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold-light);
+}
+
+.account-orders {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-order-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  background: rgba(11, 11, 11, 0.68);
+  border: 1px solid var(--border-subtle);
+}
+
+.account-order-id {
+  font-size: 0.66rem;
+  letter-spacing: 0.16em;
+  color: var(--gold);
+}
+
+.account-order-row h4 {
+  font-family: var(--font-heading);
+  font-size: 1.02rem;
+  font-weight: 500;
+  color: var(--white);
+  margin: 2px 0;
+}
+
+.account-order-row p {
+  font-size: 0.78rem;
+  color: var(--grey);
+}
+
+.account-order-row strong {
+  font-family: var(--font-heading);
+  font-size: 1.12rem;
+  color: var(--gold-light);
+}
+
+.account-member-note {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: rgba(88, 102, 77, 0.18);
+  border: 1px solid var(--sage-border);
+  color: #cdd7c4;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 980px) {
+  .account-header,
+  .account-grid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .account-fit-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,13 @@
+# Phase 1 & Core Python Backend Dependencies (Python 3.11)
+# Note: Install PyTorch CUDA first via:
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-dotenv==1.0.1
+httpx==0.28.1
+pillow==11.1.0
+opencv-python==4.11.0.86
+numpy==1.26.4
+ultralytics==8.3.75
+pydantic==2.10.6
+python-multipart==0.0.20
